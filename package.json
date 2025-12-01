@@ -1,0 +1,36 @@
+{
+    "name": "shoresquad",
+    "version": "1.0.0",
+    "description": "Rally your crew, track weather, and hit the next beach cleanup with our dope map app!",
+    "main": "index.html",
+    "scripts": {
+        "start": "live-server --port=3000 --host=127.0.0.1 --open=/",
+        "dev": "live-server --port=3000 --host=127.0.0.1 --open=/ --watch=css,js",
+        "build": "echo 'Production build not configured yet'",
+        "test": "echo 'No tests configured yet'"
+    },
+    "keywords": [
+        "beach",
+        "cleanup",
+        "environment",
+        "social",
+        "weather",
+        "maps",
+        "eco-friendly"
+    ],
+    "author": "ShoreSquad Team",
+    "license": "MIT",
+    "devDependencies": {
+        "live-server": "^1.2.2"
+    },
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/your-username/shoresquad.git"
+    },
+    "homepage": "https://shoresquad.app",
+    "browserslist": [
+        "> 1%",
+        "last 2 versions",
+        "not dead"
+    ]
+}
